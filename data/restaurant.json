@@ -1,0 +1,273 @@
+{
+  "brand": {
+    "name": "The Golden Carnival Waffle Cafe",
+    "shortName": "GOLDEN CARNIVAL",
+    "displayName": "Golden\nCarnival",
+    "tagline": "A little golden in every bite.",
+    "logo": "",
+    "hero": "assets/images/waffle.webp",
+    "instagram": "",
+    "maps": "https://maps.app.goo.gl/SyvzDjjNLxm5tcgh9",
+    "reviewUrl": "https://www.google.com/maps/search/?api=1&query=The+Golden+Carnival+Waffle+Cafe+Modasa&query_place_id=ChIJmZp4fwDxXTkRxwZ0IVPGsIk",
+    "address": "Ground floor, Pramukh Dham Complex, 5 Malpur Road, Nijanand Society, Jalaram Society, Modasa, Gujarat 383315",
+    "phone": "+91 80009 44422",
+    "hours": "Listed: daily 12:00 PM \u2013 midnight (confirm before visiting)",
+    "rating": 4.5,
+    "reviewCount": 55,
+    "colors": {
+      "dark": "#24180f",
+      "paper": "#fbf7ed",
+      "gold": "#e8b648",
+      "ink": "#34271c"
+    },
+    "buttons": [
+      {
+        "id": "menu",
+        "label": "Explore our menu"
+      },
+      {
+        "id": "instagram",
+        "label": "Instagram"
+      },
+      {
+        "id": "reviews",
+        "label": "Google reviews"
+      },
+      {
+        "id": "directions",
+        "label": "Get directions"
+      }
+    ]
+  },
+  "demo": true,
+  "categories": [
+    {
+      "name": "Waffles",
+      "enabled": true,
+      "image": ""
+    },
+    {
+      "name": "Hot Coffee",
+      "enabled": true,
+      "image": ""
+    },
+    {
+      "name": "Cold Coffee",
+      "enabled": true,
+      "image": ""
+    },
+    {
+      "name": "Desserts",
+      "enabled": true,
+      "image": ""
+    },
+    {
+      "name": "Burgers",
+      "enabled": true,
+      "image": ""
+    },
+    {
+      "name": "Pizza",
+      "enabled": true,
+      "image": ""
+    },
+    {
+      "name": "Sandwiches",
+      "enabled": true,
+      "image": ""
+    },
+    {
+      "name": "Momos",
+      "enabled": true,
+      "image": ""
+    },
+    {
+      "name": "Shakes",
+      "enabled": true,
+      "image": ""
+    },
+    {
+      "name": "Tea",
+      "enabled": true,
+      "image": ""
+    },
+    {
+      "name": "Mocktails",
+      "enabled": true,
+      "image": ""
+    },
+    {
+      "name": "Bakery",
+      "enabled": true,
+      "image": ""
+    },
+    {
+      "name": "Snacks",
+      "enabled": true,
+      "image": ""
+    },
+    {
+      "name": "Breakfast",
+      "enabled": true,
+      "image": ""
+    },
+    {
+      "name": "Maggi",
+      "enabled": true,
+      "image": ""
+    },
+    {
+      "name": "Combos",
+      "enabled": true,
+      "image": ""
+    }
+  ],
+  "items": [
+    {
+      "id": "1",
+      "name": "Chocolate Strawberry Waffle",
+      "category": "Waffles",
+      "price": 179,
+      "description": "Golden waffle, chocolate drizzle and strawberries.",
+      "images": [
+        "assets/images/waffle.webp"
+      ],
+      "available": true,
+      "featured": true,
+      "diet": "",
+      "ingredients": "",
+      "allergens": "",
+      "sizes": []
+    },
+    {
+      "id": "2",
+      "name": "Classic Cappuccino",
+      "category": "Hot Coffee",
+      "price": 99,
+      "description": "Silky steamed milk and rich espresso.",
+      "images": [
+        "assets/images/cappuccino.webp"
+      ],
+      "available": true,
+      "featured": false,
+      "diet": "",
+      "ingredients": "",
+      "allergens": "",
+      "sizes": []
+    },
+    {
+      "id": "3",
+      "name": "Iced Coffee",
+      "category": "Cold Coffee",
+      "price": 129,
+      "description": "Chilled coffee with a creamy finish.",
+      "images": [
+        "assets/images/iced-coffee.webp"
+      ],
+      "available": true,
+      "featured": false,
+      "diet": "",
+      "ingredients": "",
+      "allergens": "",
+      "sizes": []
+    },
+    {
+      "id": "4",
+      "name": "Fudgy Brownie",
+      "category": "Desserts",
+      "price": 149,
+      "description": "Warm chocolate brownie with vanilla ice cream.",
+      "images": [
+        "assets/images/brownie.webp"
+      ],
+      "available": true,
+      "featured": false,
+      "diet": "",
+      "ingredients": "",
+      "allergens": "",
+      "sizes": []
+    },
+    {
+      "id": "5",
+      "name": "Classic Veg Burger",
+      "category": "Burgers",
+      "price": 119,
+      "description": "A crisp patty, fresh vegetables and sauce.",
+      "images": [
+        "assets/images/burger.webp"
+      ],
+      "available": true,
+      "featured": false,
+      "diet": "",
+      "ingredients": "",
+      "allergens": "",
+      "sizes": []
+    },
+    {
+      "id": "6",
+      "name": "Margherita Pizza",
+      "category": "Pizza",
+      "price": 199,
+      "description": "Tomato, mozzarella and a golden crust.",
+      "images": [
+        "assets/images/pizza.webp"
+      ],
+      "available": true,
+      "featured": false,
+      "diet": "",
+      "ingredients": "",
+      "allergens": "",
+      "sizes": []
+    },
+    {
+      "id": "7",
+      "name": "Grilled Sandwich",
+      "category": "Sandwiches",
+      "price": 129,
+      "description": "Toasted bread with a delicious vegetable filling.",
+      "images": [
+        "assets/images/sandwich.webp"
+      ],
+      "available": true,
+      "featured": false,
+      "diet": "",
+      "ingredients": "",
+      "allergens": "",
+      "sizes": []
+    },
+    {
+      "id": "8",
+      "name": "Steamed Momos",
+      "category": "Momos",
+      "price": 109,
+      "description": "Soft dumplings with a savoury vegetable filling.",
+      "images": [
+        "assets/images/momos.webp"
+      ],
+      "available": true,
+      "featured": false,
+      "diet": "",
+      "ingredients": "",
+      "allergens": "",
+      "sizes": []
+    },
+    {
+      "id": "9",
+      "name": "Chocolate Thick Shake",
+      "category": "Shakes",
+      "price": 159,
+      "description": "A thick, creamy chocolate treat.",
+      "images": [
+        "assets/images/shake.webp"
+      ],
+      "available": true,
+      "featured": false,
+      "diet": "",
+      "ingredients": "",
+      "allergens": "",
+      "sizes": []
+    }
+  ],
+  "reviews": [],
+  "reviewSpeed": 5000
+}
