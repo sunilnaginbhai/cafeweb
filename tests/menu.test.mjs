@@ -21,7 +21,7 @@ async function app({saved, config=configuration, reduced=false, unavailable=fals
  if(unavailable)window.IntersectionObserver=undefined;
  window.document.querySelector('dialog').showModal=function(){this.open=true};
  window.document.querySelector('dialog').close=function(){this.open=false;this.dispatchEvent(new window.Event('close'))};
- window.eval(['js/store.js','js/motion.js','js/app.js'].map(file=>readFileSync(root+file,'utf8')).join('\n')); 
+ window.eval(['js/store.js','js/motion.js','js/app.js'].map(file=>readFileSync(root+file,'utf8')).join('\n'));
  await new Promise(r=>setTimeout(r,25));
  return {window,document:window.document,listeners};
 }
