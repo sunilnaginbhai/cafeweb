@@ -1,0 +1,11 @@
+{
+  "name": "golden-carnival-cafe",
+  "private": true,
+  "scripts": {
+    "test": "node tests/menu.test.mjs",
+    "check": "node --check js/store.js && node --check js/motion.js && node --check js/app.js && node --check js/admin.js"
+  },
+  "devDependencies": {
+    "happy-dom": "21.0.4"
+  }
+}
